@@ -1,0 +1,107 @@
+name,department,type,specialization,capacity,availability
+CS-CRB001,CS,Theory,General,63,Available
+CS-CRB002,CS,Theory,General,74,Available
+CS-CRB003,CS,Theory,General,62,Available
+CS-CRB004,CS,Theory,General,60,Available
+CS-CRB005,CS,Theory,General,80,Available
+CS-CRB006,CS,Theory,General,70,Available
+CS-CRB007,CS,Theory,General,72,Available
+CS-CRB008,CS,Theory,General,80,Available
+CS-LAB001,CS,Lab,Programming,52,Available
+CS-LAB002,CS,Lab,Programming,56,Available
+CS-LAB003,CS,Lab,Programming,52,Available
+CS-LAB004,CS,Lab,Programming,55,Available
+CS-LAB005,CS,Lab,Programming,59,Available
+CS-LAB006,CS,Lab,Programming,52,Available
+CS-LAB007,CS,Lab,Programming,54,Available
+CS-LAB008,CS,Lab,Programming,54,Available
+EC-101,EC,Theory,General,68,Available
+EC-102,EC,Theory,General,69,Available
+EC-103,EC,Theory,General,69,Available
+EC-104,EC,Theory,General,63,Available
+EC-105,EC,Theory,General,65,Available
+EC-106,EC,Theory,General,80,Available
+EC-107,EC,Theory,General,75,Available
+EC-108,EC,Theory,General,80,Available
+EC-109,EC,Theory,General,77,Available
+EC-110,EC,Theory,General,79,Available
+EC Lab -01,EC,Lab,Electronics,60,Available
+EC Lab -02,EC,Lab,Electronics,50,Available
+EC Lab -03,EC,Lab,Electronics,51,Available
+EC Lab -04,EC,Lab,Electronics,52,Available
+EC Lab -05,EC,Lab,Electronics,55,Available
+CH-101,CH,Theory,General,74,Available
+CH-102,CH,Theory,General,67,Available
+CH-103,CH,Theory,General,75,Available
+CH-104,CH,Theory,General,72,Available
+CH-105,CH,Theory,General,69,Available
+CH-106,CH,Theory,General,78,Available
+CH-107,CH,Theory,General,63,Available
+CH-108,CH,Theory,General,76,Available
+CH-109,CH,Theory,General,73,Available
+CH-110,CH,Theory,General,77,Available
+CH Lab -01,CH,Lab,Chemistry,57,Available
+CH Lab -02,CH,Lab,Chemistry,56,Available
+CH Lab -03,CH,Lab,Chemistry,60,Available
+CH Lab -04,CH,Lab,Chemistry,54,Available
+CH Lab -05,CH,Lab,Chemistry,55,Available
+TE-101,TE,Theory,General,69,Available
+TE-102,TE,Theory,General,78,Available
+TE-103,TE,Theory,General,63,Available
+TE-104,TE,Theory,General,62,Available
+TE-105,TE,Theory,General,77,Available
+TE-106,TE,Theory,General,80,Available
+TE-107,TE,Theory,General,65,Available
+TE-108,TE,Theory,General,62,Available
+TE-109,TE,Theory,General,70,Available
+TE-110,TE,Theory,General,72,Available
+TE Lab -01,TE,Lab,Telecommunication,60,Available
+TE Lab -02,TE,Lab,Telecommunication,52,Available
+TE Lab -03,TE,Lab,Telecommunication,52,Available
+TE Lab -04,TE,Lab,Telecommunication,59,Available
+TE Lab -05,TE,Lab,Telecommunication,59,Available
+AS-101,AS,Theory,General,67,Available
+AS-102,AS,Theory,General,60,Available
+AS-103,AS,Theory,General,63,Available
+AS-104,AS,Theory,General,60,Available
+AS-105,AS,Theory,General,63,Available
+AS-106,AS,Theory,General,68,Available
+AS-107,AS,Theory,General,63,Available
+AS-108,AS,Theory,General,65,Available
+AS-109,AS,Theory,General,73,Available
+AS-110,AS,Theory,General,73,Available
+AS Lab -01,AS,Lab,Aerospace,59,Available
+AS Lab -02,AS,Lab,Aerospace,54,Available
+AS Lab -03,AS,Lab,Aerospace,58,Available
+AS Lab -04,AS,Lab,Aerospace,58,Available
+AS Lab -05,AS,Lab,Aerospace,60,Available
+BT-101,BT,Theory,General,77,Available
+BT-102,BT,Theory,General,61,Available
+BT-103,BT,Theory,General,71,Available
+BT-104,BT,Theory,General,64,Available
+BT-105,BT,Theory,General,71,Available
+BT-106,BT,Theory,General,67,Available
+BT-107,BT,Theory,General,68,Available
+BT-108,BT,Theory,General,73,Available
+BT-109,BT,Theory,General,72,Available
+BT-110,BT,Theory,General,74,Available
+BT Lab -01,BT,Lab,Biotechnology,60,Available
+BT Lab -02,BT,Lab,Biotechnology,53,Available
+BT Lab -03,BT,Lab,Biotechnology,53,Available
+BT Lab -04,BT,Lab,Biotechnology,55,Available
+BT Lab -05,BT,Lab,Biotechnology,51,Available
+ME-101,ME,Theory,General,62,Available
+ME-102,ME,Theory,General,71,Available
+ME-103,ME,Theory,General,68,Available
+ME-104,ME,Theory,General,68,Available
+ME-105,ME,Theory,General,68,Available
+ME-106,ME,Theory,General,75,Available
+ME-107,ME,Theory,General,68,Available
+ME-108,ME,Theory,General,74,Available
+ME-109,ME,Theory,General,71,Available
+ME-110,ME,Theory,General,67,Available
+ME Lab -01,ME,Lab,Mechanical,57,Available
+ME Lab -02,ME,Lab,Mechanical,52,Available
+CCH1,ME,Lab,CAD,52,Available
+CCH2,ME,Lab,CAD,58,Available
+CCH3,ME,Lab,CAD,55,Available
